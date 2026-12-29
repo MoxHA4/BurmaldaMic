@@ -1,0 +1,6 @@
+* text=auto
+*.cmd text eol=crlf
+*.onnx binary
+*.exe binary
+*.png binary
+/runtime/** -text linguist-vendored

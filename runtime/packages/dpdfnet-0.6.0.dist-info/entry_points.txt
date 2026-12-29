@@ -1,0 +1,2 @@
+[console_scripts]
+dpdfnet = dpdfnet.cli:main
